@@ -1,4 +1,5 @@
 The following use cases should be supported by STIX-ORM.
+Code snippets are provided below for each use case...
 
 ## Create Feeds
 Create a feeds object initially without any feeds attached
