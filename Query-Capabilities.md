@@ -1,9 +1,8 @@
 # Statistics
 
 ## Feeds
-* A list of all the feed sources as a table
-
-
+* A list of all the Feeds object as a table
+* Each Feeds then expand to the list of Feed objects as a table
 
 # Searching 
 
