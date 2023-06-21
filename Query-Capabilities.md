@@ -2,7 +2,8 @@
 
 ## Feeds & Feed
 * A list of all the Feeds object as a table
-* Each Feeds then expand to the list of Feed objects as a table
+* A list of all the Feed inside each Feeds as a table
+* The total count of ThreatSubObjects for each Feeds with first when was created and last when was modified
 
 # Searching 
 
