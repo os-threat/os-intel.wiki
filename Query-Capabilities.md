@@ -1,3 +1,10 @@
+# Statistics
+
+## Feeds
+* A list of all the feed sources as a table
+
+
+
 # Searching 
 
 ## Search observables
