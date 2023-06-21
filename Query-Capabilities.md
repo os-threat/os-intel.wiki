@@ -9,7 +9,7 @@ Glossary:
 * any(*): any match is required 
 * all(*): all matches are required
 
-AlternateDataStream:
+**AlternateDataStream:**
 * name: exact, regex
 * hashes: any(exact),all(exact)
 * size: exact
