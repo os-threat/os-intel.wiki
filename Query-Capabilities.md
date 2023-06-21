@@ -3,8 +3,13 @@
 ## Search observables
 
 The observables from the [documentation](https://stix2.readthedocs.io/en/latest/api/v21/stix2.v21.observables.html).
+Glossary:
+* exact: a string or number are identical
+* regex: uses a regex to match a string
+* any(*): any match is required 
+* all(*): all matches are required
 
 AlternateDataStream:
 * name: exact, regex
-* hashes: exact, any
+* hashes: any(exact),all(exact)
 * size: exact
