@@ -1,6 +1,6 @@
 # Statistics
 
-## Feeds
+## Feeds & Feed
 * A list of all the Feeds object as a table
 * Each Feeds then expand to the list of Feed objects as a table
 
